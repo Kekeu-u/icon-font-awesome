@@ -39,6 +39,7 @@ export * from './iconFontAwesomeMoneyMoneyBillTransfer';
 export * from './iconFontAwesomeMoneyMoneyBill1Wave';
 export * from './iconFontAwesomeMoneyMoneyBill1';
 export * from './iconFontAwesomeMoneyMillSign';
+export * from './iconFontAwesomeMoneyMonero';
 export * from './iconFontAwesomeMoneyManatSign';
 export * from './iconFontAwesomeMoneyLitecoinSign';
 export * from './iconFontAwesomeMoneyLiraSign';

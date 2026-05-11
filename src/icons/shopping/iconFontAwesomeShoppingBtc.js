@@ -1,3 +1,3 @@
 export const iconFontAwesomeShoppingBtc = (
-	<i className="fa-solid fa-btc"></i>
+	<i className="fa-brands fa-btc"></i>
 );

@@ -12237,6 +12237,7 @@ import {
     iconFontAwesomeMoneyLitecoinSign,
     iconFontAwesomeMoneyManatSign,
     iconFontAwesomeMoneyMillSign,
+    iconFontAwesomeMoneyMonero,
     iconFontAwesomeMoneyMoneyBill1,
     iconFontAwesomeMoneyMoneyBill1Wave,
     iconFontAwesomeMoneyMoneyBill,
@@ -12513,6 +12514,13 @@ const moneyIcons = [
         title: __('Mill Sign', 'icon-font-awesome'),
         icon: iconFontAwesomeMoneyMillSign,
         categories: ['money'],
+    },
+    {
+        name: 'iconFontAwesomeMoneyMonero',
+        title: __('Monero', 'icon-font-awesome'),
+        icon: iconFontAwesomeMoneyMonero,
+        categories: ['money'],
+        keywords: ['xmr'],
     },
     {
         name: 'iconFontAwesomeMoneyMoneyBill1',
